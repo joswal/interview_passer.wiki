@@ -2,6 +2,6 @@
 - **[Java](https://github.com/joswal/interview_passer/wiki/Java)**
   - [JVM](https://github.com/joswal/interview_passer/wiki/JVM)
   - [Java Versions](Category-1-Subcategory-1.2)
-- **TypeScript**
+- **[TypeScript](https://github.com/joswal/interview_passer/wiki/TypeScript)**
   - [General](Category-2-Subcategory-2.1)
   - [Angular](Category-2-Subcategory-2.2)
