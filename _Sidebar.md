@@ -1,0 +1,7 @@
+- [Home](Home)
+- **Java**
+  - [JVM](Category-1-Subcategory-1.1)
+  - [Java Versions](Category-1-Subcategory-1.2)
+- **TypeScript**
+  - [General](Category-2-Subcategory-2.1)
+  - [Angular](Category-2-Subcategory-2.2)
