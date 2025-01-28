@@ -1,10 +1,10 @@
   * [Home](./Home)
   * [Cloud](./Cloud)
-  * [Cloud:AWS](./Cloud:AWS)
-  * [Cloud:AWS:Cost_Management](./Cloud:AWS:Cost_Management)
+    * [AWS](./Cloud%3AAWS)
+      * [Cost_Management](./Cloud%3AAWS%3ACost_Management)
   * [Devops](./Devops)
   * [Java](./Java)
-  * [Java:JVM](./Java:JVM)
+    * [JVM](./Java%3AJVM)
   * [TypeScript](./TypeScript)
 
 
