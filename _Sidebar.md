@@ -1,6 +1,6 @@
 - [Home](Home)
-- **Java**
-  - [JVM](Category-1-Subcategory-1.1)
+- **[Java](https://github.com/joswal/interview_passer/wiki/Java)**
+  - [JVM](https://github.com/joswal/interview_passer/wiki/JVM)
   - [Java Versions](Category-1-Subcategory-1.2)
 - **TypeScript**
   - [General](Category-2-Subcategory-2.1)
