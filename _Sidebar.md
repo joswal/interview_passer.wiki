@@ -5,3 +5,6 @@
 - **[TypeScript](https://github.com/joswal/interview_passer/wiki/TypeScript)**
   - [General](Category-2-Subcategory-2.1)
   - [Angular](Category-2-Subcategory-2.2)
+- **[AWS](https://github.com/joswal/interview_passer/wiki/AWS)**
+  - [General](Category-2-Subcategory-2.1)
+  - [Cost Management](Category-2-Subcategory-2.2)
