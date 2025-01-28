@@ -15,3 +15,13 @@ This is for JVM Related questions in Java
      - **Metaspace:** Stores class metadata, not directly managed by the garbage collector, but unused class metadata can still be unloaded.
    </details>
 
+2. <details>
+     <summary> Which compilers does the JVM use and is Java compiled or interpreted? </summary>
+
+     **Answer:**
+
+    The Java Virtual Machine (JVM) is a key component in the execution of Java programs, but it doesn't directly compile Java code. The process of executing Java programs involves multiple steps, and Java uses a combination of compilation and interpretation.
+
+    Java is both compiled and interpreted as it follows a two-step process for compiling and executing code:
+     - **javac:** This is the primary compiler used in Java to compile source code (.java files) into bytecode (.class files).
+     - **JVM (Interpreter + JIT Compiler):** After compiling the bytecode, the JVM may interpret the bytecode initially or/and then use a JIT compiler (e.g., HotSpot in the Oracle JVM) to convert bytecode into machine code for faster execution.
