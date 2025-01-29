@@ -6,9 +6,8 @@
   * [Java](./Java)
     * [Concurrency](./Java%3AConcurrency)
     * [JVM](./Java%3AJVM)
-  * Programing
-    * [Concurrency](./Programing%3AConcurrency)
   * Programming
+    * [Concurrency](./Programming%3AConcurrency)
     * [OOP](./Programming%3AOOP)
   * [TypeScript](./TypeScript)
 
